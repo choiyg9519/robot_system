@@ -1,0 +1,48 @@
+#arrowAnim {
+    width: 1vw;
+    /* height: 15vh; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  
+  .arrow {
+    width: 1px;
+    height: 1px;
+    border: 0.3vw solid;
+    border-color: rgb(114, 114, 114) transparent transparent rgb(114, 114, 114);
+    transform: rotate(135deg); 
+  }
+  
+  
+  .arrowSliding {
+    position: absolute;
+    -webkit-animation: slide 2s linear infinite; 
+            animation: slide 2s linear infinite;
+  }
+  
+  .delay1 {
+    -webkit-animation-delay: 0.5s; 
+      animation-delay: 0.5s;
+  }
+  .delay2 {
+    -webkit-animation-delay: 1s; 
+      animation-delay: 1s;
+  }
+  .delay3 {
+    -webkit-animation-delay: 1.5s; 
+      animation-delay: 1.5s;
+  }
+  
+  @-webkit-keyframes slide {
+      0% { opacity:0; transform: translateX(-2vw); }	
+     20% { opacity:1; transform: translateX(-1vw); }	
+     80% { opacity:1; transform: translateX(1vw); }	
+    100% { opacity:0; transform: translateX(2vw); }	
+  }
+  @keyframes slide {
+      0% { opacity:0; transform: translateX(-2vw); }	
+     20% { opacity:1; transform: translateX(-1vw); }	
+     80% { opacity:1; transform: translateX(1vw); }	
+    100% { opacity:0; transform: translateX(2vw); }	
+  }
